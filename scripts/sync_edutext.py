@@ -12,6 +12,7 @@ Outputs
 Usage
   python3 scripts/sync_edutext.py --edutext ../edutext          # regenerate outputs
   python3 scripts/sync_edutext.py --edutext ../edutext --check  # validate only, exit 1 on drift
+  python3 scripts/sync_edutext.py --check --offline             # no edutext clone: files, statuses, IDs vs characters.json
 """
 from __future__ import annotations
 
@@ -66,7 +67,8 @@ def edutext_commit(repo: Path) -> str | None:
         return None
 
 
-def validate(links: dict, people: dict) -> list[str]:
+def validate(links: dict, people: dict | None) -> list[str]:
+    """people=None (offline) skips checks that need the EDUText directory."""
     errors = []
     pngs = {p.name for p in ROOT.glob("*.png")}
     for f in sorted(pngs - links.keys()):
@@ -79,7 +81,9 @@ def validate(links: dict, people: dict) -> list[str]:
         if st not in STATUSES:
             errors.append(f"{f}: unknown status {st!r}")
         if st == "linked":
-            if cid not in people:
+            if not isinstance(cid, str) or not re.fullmatch(r"C\d+", cid):
+                errors.append(f"{f}: linked portraits need an edutextId like C001")
+            elif people is not None and cid not in people:
                 errors.append(f"{f}: {cid} is not in the EDUText directory")
             elif cid in seen:
                 errors.append(f"{f}: {cid} is already linked to {seen[cid]}")
@@ -90,6 +94,9 @@ def validate(links: dict, people: dict) -> list[str]:
         m = re.match(r"^(C\d+)[A-Z]", f)
         if m and m.group(1) != cid:
             errors.append(f"{f}: filename prefix {m.group(1)} does not match edutextId {cid}")
+        lid = e.get("eduLocalId")
+        if lid is not None and (st == "linked" or not re.fullmatch(r"W\d{4}", str(lid))):
+            errors.append(f"{f}: eduLocalId must look like W0001 and is only for unlinked portraits")
         if st != "linked" and not e.get("note"):
             errors.append(f"{f}: unlinked portraits need a note")
     return errors
@@ -101,6 +108,8 @@ def build(links: dict, people: dict, source: dict) -> tuple[str, str]:
         e = links[f]
         p = people.get(e.get("edutextId") or "")
         item = {"file": f, "url": RAW_BASE + f, "status": e["status"], "edutextId": e.get("edutextId")}
+        if e.get("eduLocalId"):
+            item["eduLocalId"] = e["eduLocalId"]
         if p:
             item.update({"formalEn": p["formalEn"], "formalJa": p["formalJa"], "call": p["call"],
                          "familiar": p["familiar"], "section": p["section"]})
@@ -136,10 +145,10 @@ def build(links: dict, people: dict, source: dict) -> tuple[str, str]:
         sections.setdefault(p["section"], []).append(cid)
     for sec, ids in sections.items():
         lines.append(f"| {sec} | {len(ids)} | {sum(1 for c in ids if c in by_id)} |")
-    lines += ["", "## 紐づけを待っている画像", "", "| ファイル | 状態 | メモ |", "| --- | --- | --- |"]
+    lines += ["", "## 名簿に ID がない画像", "", "| ファイル | 状態 | edu ローカルID | メモ |", "| --- | --- | --- | --- |"]
     for x in portraits:
-        if x["status"] in ("needs-decision", "not-in-edutext"):
-            lines.append(f"| {x['file']} | {x['status']} | {x.get('note', '')} |")
+        if x["status"] != "linked":
+            lines.append(f"| {x['file']} | {x['status']} | {x.get('eduLocalId', '')} | {x.get('note', '')} |")
     lines += ["", "## 画像がない主要キャスト（E528 人口拡張を除く）", ""]
     missing = [cid for sec, ids in sections.items() if not sec.startswith("E528") for cid in ids if cid not in by_id]
     for cid in missing:
@@ -152,14 +161,32 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--edutext", type=Path, default=ROOT.parent / "edutext", help="local clone of gentaron/edutext")
     ap.add_argument("--check", action="store_true", help="validate and compare with committed outputs; write nothing")
+    ap.add_argument("--offline", action="store_true", help="with --check: run without the edutext clone")
     args = ap.parse_args()
+    links = json.loads(LINKS.read_text(encoding="utf-8"))["portraits"]
+
+    if args.offline:
+        if not args.check:
+            print("error: --offline only works with --check", file=sys.stderr)
+            return 2
+        errors = validate(links, None)
+        committed = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {"portraits": []}
+        keys = ("file", "status", "edutextId", "eduLocalId", "note")
+        have = [{k: x.get(k) for k in keys} for x in committed["portraits"]]
+        want = [{"file": f, **{k: links[f].get(k) for k in keys[1:]}} for f in sorted(links)]
+        if have != want:
+            errors.append("characters.json does not match portrait-links.json; run scripts/sync_edutext.py")
+        for e in errors:
+            print("error:", e, file=sys.stderr)
+        if not errors:
+            print(f"ok (offline): {len(links)} portraits match portrait-links.json and characters.json")
+        return 1 if errors else 0
 
     names = args.edutext / "character-names_EN.txt"
     if not names.exists():
         print(f"error: {names} not found (clone gentaron/edutext and pass --edutext)", file=sys.stderr)
         return 2
     people = parse_directory(names)
-    links = json.loads(LINKS.read_text(encoding="utf-8"))["portraits"]
     errors = validate(links, people)
     source = {"repo": "gentaron/edutext", "file": names.name, "commit": edutext_commit(args.edutext), "entries": len(people)}
     manifest, coverage = build(links, people, source)

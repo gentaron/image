@@ -33,14 +33,17 @@ EDU Image は Eternal Dominion Universe（EDU）のキャラクターポート�
 
 - `linked` — EDUText の ID に紐づけ済み（1 ID につき 1 枚）
 - `needs-decision` — 候補が複数あり、どの人物か決める必要がある
-- `not-in-edutext` — 物語には出るが名簿にまだ ID がない人物
+- `not-in-edutext` — 物語には出るが名簿にまだ ID がない人物。edu 側にローカルID（`W0001` など）があれば `eduLocalId` に記録する
 - `creature` — 敵・クリーチャーなど、人物名簿の対象外
 
 ```bash
 # edutext を隣に clone しておく（非公開リポジトリ）
 python3 scripts/sync_edutext.py --edutext ../edutext          # characters.json / COVERAGE.md を更新
 python3 scripts/sync_edutext.py --edutext ../edutext --check  # 未登録の PNG・存在しない ID・重複・生成物のずれを検出
+python3 scripts/sync_edutext.py --check --offline             # edutext なしでできる範囲だけ検証
 ```
+
+GitHub Actions（`.github/workflows/portraits.yml`）は push のたびにオフライン検証を実行する。リポジトリの Secret に edutext を読めるトークンを `EDUTEXT_TOKEN` として登録すると、名簿と突き合わせる完全な検証も行う。
 
 ### ファイル命名規則
 
@@ -79,7 +82,9 @@ EDU Image is the centralized image asset repository for character portraits in t
 
 The canonical character list is `character-names_EN.txt` in [gentaron/edutext](https://github.com/gentaron/edutext) (IDs C001+, 1874 people). Every PNG is classified in `portrait-links.json`; `scripts/sync_edutext.py` generates `characters.json` (URL, ID, formal EN/JA names, `byEdutextId` lookup) and `COVERAGE.md`. Run it with `--check` to catch unlisted PNGs, unknown or duplicate IDs, and stale outputs.
 
-Statuses: `linked`, `needs-decision`, `not-in-edutext`, `creature`.
+Statuses: `linked`, `needs-decision`, `not-in-edutext` (with `eduLocalId` when edu has a local W-ID), `creature`.
+
+CI (`.github/workflows/portraits.yml`) runs `--check --offline` on every push; set an `EDUTEXT_TOKEN` secret with read access to gentaron/edutext to also run the full check.
 
 ### Naming Convention
 

@@ -3,7 +3,7 @@
 `scripts/sync_edutext.py` が生成するファイル。手で編集しない（直すときは `portrait-links.json`）。
 
 - 名簿: `gentaron/edutext/character-names_EN.txt` @ `fbf9d58`（1874 人）
-- 画像: 128 枚 — 紐づけ済み 101 / 要判断 1 / 名簿外の人物 10 / 敵・クリーチャー 16
+- 画像: 128 枚 — 紐づけ済み 102 / 要判断 0 / 名簿外の人物 10 / 敵・クリーチャー 16
 
 ## 区分ごとのカバー率
 
@@ -11,7 +11,7 @@
 | --- | ---: | ---: |
 | AURALIS and principal cast | 16 | 12 |
 | Iris and Crescent | 40 | 40 |
-| Jen's circle | 20 | 0 |
+| Jen's circle | 20 | 1 |
 | Jun and Sitra-Celes | 7 | 1 |
 | Casteria and Earth | 21 | 18 |
 | Diana's eras | 5 | 1 |
@@ -22,21 +22,36 @@
 | New cast: naming-style and philosophy expansion, 2026-11-27 | 488 | 6 |
 | E528 population expansion: 1200 new people | 1200 | 0 |
 
-## 紐づけを待っている画像
+## 名簿に ID がない画像
 
-| ファイル | 状態 | メモ |
-| --- | --- | --- |
-| Araki.png | not-in-edutext | kasuteriasan の荒木先輩。名簿に未登録。 |
-| Garo.png | not-in-edutext | worldedu の影の同盟リーダー。edu 側ローカルID W0006。 |
-| GotaUchida.png | not-in-edutext | kasuteriasan の内田郷太。名簿に未登録。 |
-| IreneDirector.png | not-in-edutext | IRIS_3 の Director Irene。C053 アイリーン・ウィットモア（Jen編）とは別人の可能性が高く、名簿に未登録。 |
-| Ray.png | needs-decision | 候補が2人: C063 レイモンド・アシュフォード（Jen編）/ C109 レイモンド・ヴァンデルト（nebura）。どちらの肖像か決めて edutextId を入れる。 |
-| ShintaroMiyazaki.png | not-in-edutext | kasuteriasan の宮崎慎太郎。名簿に未登録。 |
-| ShioriUenishi.png | not-in-edutext | kasuteriasan の上西栞（上西菫 C079 の家族）。名簿に未登録。 |
-| ShuntaroSakaguchi.png | not-in-edutext | kasuteriasan の坂口俊太郎。名簿に未登録。 |
-| Temirtaron.png | not-in-edutext | worldedu。edu 側ローカルID W0004。 |
-| Willie.png | not-in-edutext | IRIS_1 のアイリスの相棒。edu 側ローカルID W0001。 |
-| Zena.png | not-in-edutext | worldedu のマトリカル改革。edu 側ローカルID W0005。 |
+| ファイル | 状態 | edu ローカルID | メモ |
+| --- | --- | --- | --- |
+| AbyssSpider.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| Araki.png | not-in-edutext |  | kasuteriasan の荒木先輩。名簿に未登録。 |
+| FallenAngel.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| FlameSpiritKing.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| FrostGuardian.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| Garo.png | not-in-edutext | W0006 | worldedu の影の同盟（Shadow Union）リーダー。名簿に未登録。 |
+| GotaUchida.png | not-in-edutext |  | kasuteriasan の内田郷太。名簿に未登録。 |
+| IreneDirector.png | not-in-edutext |  | IRIS_3 の局長アイリーン（制服・眼鏡の肖像）。Jen編の魔術師アイリーン・ウィットモア（C053）とは別人で、名簿に未登録。 |
+| IronGolem.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| MasterVenom.png | creature | W0002 | IRIS の敵。 |
+| PhantomWalker.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| ShintaroMiyazaki.png | not-in-edutext |  | kasuteriasan の宮崎慎太郎。名簿に未登録。 |
+| ShioriUenishi.png | not-in-edutext |  | kasuteriasan の上西栞（上西菫 C079 の家族）。名簿に未登録。 |
+| ShuntaroSakaguchi.png | not-in-edutext |  | kasuteriasan の坂口俊太郎。名簿に未登録。 |
+| SlimeDog.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| SlimeLeech.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| SlimeWoman.png | creature | W0003 | Jun and Slime の敵。 |
+| SlimeWorm.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| StardustDragon.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| Temirtaron.png | not-in-edutext | W0004 | worldedu の物理学者テミルタロン（サイケデリック・コスモロジー）。名簿に未登録。 |
+| VenomHydra.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| VoidKing.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| VoidReaper.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| Willie.png | not-in-edutext | W0001 | IRIS_1 のアイリスの相棒。名簿に未登録。 |
+| WormSnakeSlime.png | creature |  | 人物名簿の対象外（敵・クリーチャー）。 |
+| Zena.png | not-in-edutext | W0005 | worldedu のマトリカル改革運動の一員。名簿に未登録。 |
 
 ## 画像がない主要キャスト（E528 人口拡張を除く）
 
@@ -57,7 +72,6 @@
 - C060 Yormi Saarinen（ヨルミ）
 - C061 Maxime Delvaux（マックス）
 - C062 Naxine Vesper（ナクシーン）
-- C063 Raymond Ashford（レイ）
 - C064 Zara Hadid（ザラ）
 - C065 Alison Fairchild（アリー）
 - C066 Jessica Marlowe（ジェシカ）

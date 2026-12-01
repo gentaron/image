@@ -1,0 +1,37 @@
+name: portraits
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      EDUTEXT_TOKEN: ${{ secrets.EDUTEXT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # Always runs: every PNG is classified, IDs are well-formed and unique,
+      # and characters.json matches portrait-links.json.
+      - name: Check portrait links (offline)
+        run: python3 scripts/sync_edutext.py --check --offline
+
+      # gentaron/edutext is private. Add a read-only token as the EDUTEXT_TOKEN
+      # repository secret to also check IDs and names against the directory.
+      - name: Check out edutext
+        id: edutext
+        if: ${{ env.EDUTEXT_TOKEN != '' }}
+        uses: actions/checkout@v4
+        with:
+          repository: gentaron/edutext
+          token: ${{ secrets.EDUTEXT_TOKEN }}
+          path: .edutext
+          fetch-depth: 1
+
+      - name: Check against the EDUText directory
+        if: ${{ steps.edutext.outcome == 'success' }}
+        run: python3 scripts/sync_edutext.py --edutext .edutext --check

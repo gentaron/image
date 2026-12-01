@@ -1,5 +1,5 @@
 {
-  "$comment": "手で管理する対応表。PNG ファイル → edutext character-names の ID。characters.json はここから scripts/sync_edutext.py で生成する。",
+  "$comment": "手で管理する対応表。PNG → edutext character-names の ID（edutextId）。名簿外の人物は edu の wiki-supplemental.json のローカルID（eduLocalId）があれば記録する。characters.json と COVERAGE.md は scripts/sync_edutext.py で生成する。",
   "portraits": {
     "AJ.png": {
       "status": "linked",
@@ -167,7 +167,8 @@
     "Garo.png": {
       "status": "not-in-edutext",
       "edutextId": null,
-      "note": "worldedu の影の同盟リーダー。edu 側ローカルID W0006。"
+      "note": "worldedu の影の同盟（Shadow Union）リーダー。名簿に未登録。",
+      "eduLocalId": "W0006"
     },
     "Gentaro.png": {
       "status": "linked",
@@ -209,7 +210,7 @@
     "IreneDirector.png": {
       "status": "not-in-edutext",
       "edutextId": null,
-      "note": "IRIS_3 の Director Irene。C053 アイリーン・ウィットモア（Jen編）とは別人の可能性が高く、名簿に未登録。"
+      "note": "IRIS_3 の局長アイリーン（制服・眼鏡の肖像）。Jen編の魔術師アイリーン・ウィットモア（C053）とは別人で、名簿に未登録。"
     },
     "Iris.png": {
       "status": "linked",
@@ -328,7 +329,8 @@
     "MasterVenom.png": {
       "status": "creature",
       "edutextId": null,
-      "note": "IRIS の敵。edu 側ローカルID W0002。"
+      "note": "IRIS の敵。",
+      "eduLocalId": "W0002"
     },
     "MikaelGabrieli.png": {
       "status": "linked",
@@ -376,9 +378,9 @@
       "edutextId": "C118"
     },
     "Ray.png": {
-      "status": "needs-decision",
-      "edutextId": null,
-      "note": "候補が2人: C063 レイモンド・アシュフォード（Jen編）/ C109 レイモンド・ヴァンデルト（nebura）。どちらの肖像か決めて edutextId を入れる。"
+      "status": "linked",
+      "edutextId": "C063",
+      "note": "Jen編のレイ（Level 500 の従者）。素朴な服装の若い青年の肖像で、nebura の工作員レイ・ヴァンデルト（C109）とは別人。"
     },
     "ReidKakizaki.png": {
       "status": "linked",
@@ -440,7 +442,8 @@
     "SlimeWoman.png": {
       "status": "creature",
       "edutextId": null,
-      "note": "Jun and Slime の敵。edu 側ローカルID W0003。"
+      "note": "Jun and Slime の敵。",
+      "eduLocalId": "W0003"
     },
     "SlimeWorm.png": {
       "status": "creature",
@@ -467,7 +470,8 @@
     "Temirtaron.png": {
       "status": "not-in-edutext",
       "edutextId": null,
-      "note": "worldedu。edu 側ローカルID W0004。"
+      "note": "worldedu の物理学者テミルタロン（サイケデリック・コスモロジー）。名簿に未登録。",
+      "eduLocalId": "W0004"
     },
     "TimurShah.png": {
       "status": "linked",
@@ -516,7 +520,8 @@
     "Willie.png": {
       "status": "not-in-edutext",
       "edutextId": null,
-      "note": "IRIS_1 のアイリスの相棒。edu 側ローカルID W0001。"
+      "note": "IRIS_1 のアイリスの相棒。名簿に未登録。",
+      "eduLocalId": "W0001"
     },
     "WormSnakeSlime.png": {
       "status": "creature",
@@ -546,7 +551,8 @@
     "Zena.png": {
       "status": "not-in-edutext",
       "edutextId": null,
-      "note": "worldedu のマトリカル改革。edu 側ローカルID W0005。"
+      "note": "worldedu のマトリカル改革運動の一員。名簿に未登録。",
+      "eduLocalId": "W0005"
     }
   }
 }
