@@ -1,0 +1,552 @@
+{
+  "$comment": "手で管理する対応表。PNG ファイル → edutext character-names の ID。characters.json はここから scripts/sync_edutext.py で生成する。",
+  "portraits": {
+    "AJ.png": {
+      "status": "linked",
+      "edutextId": "C020"
+    },
+    "AbyssSpider.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "AikeLopez.png": {
+      "status": "linked",
+      "edutextId": "C034"
+    },
+    "AinaVonRiesfeld.png": {
+      "status": "linked",
+      "edutextId": "C027"
+    },
+    "AkariNishimiya.png": {
+      "status": "linked",
+      "edutextId": "C093"
+    },
+    "Alfer.png": {
+      "status": "linked",
+      "edutextId": "C159"
+    },
+    "AlphaKane.png": {
+      "status": "linked",
+      "edutextId": "C100"
+    },
+    "Araki.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "kasuteriasan の荒木先輩。名簿に未登録。"
+    },
+    "AriaSol.png": {
+      "status": "linked",
+      "edutextId": "C141"
+    },
+    "ArifAlFatima.png": {
+      "status": "linked",
+      "edutextId": "C049"
+    },
+    "ArthurGrimm.png": {
+      "status": "linked",
+      "edutextId": "C107"
+    },
+    "ArzenCarline.png": {
+      "status": "linked",
+      "edutextId": "C113"
+    },
+    "AyakaRin.png": {
+      "status": "linked",
+      "edutextId": "C143"
+    },
+    "AzazelHectopus.png": {
+      "status": "linked",
+      "edutextId": "C039"
+    },
+    "Bobristy.png": {
+      "status": "linked",
+      "edutextId": "C181"
+    },
+    "C187ChenMingche.png": {
+      "status": "linked",
+      "edutextId": "C187"
+    },
+    "C188XuRuoheng.png": {
+      "status": "linked",
+      "edutextId": "C188"
+    },
+    "C189ShenYuwei.png": {
+      "status": "linked",
+      "edutextId": "C189"
+    },
+    "C190TangZiyu.png": {
+      "status": "linked",
+      "edutextId": "C190"
+    },
+    "C191ZhouJingxing.png": {
+      "status": "linked",
+      "edutextId": "C191"
+    },
+    "C192LiangQingyao.png": {
+      "status": "linked",
+      "edutextId": "C192"
+    },
+    "CarlosVandam.png": {
+      "status": "linked",
+      "edutextId": "C114"
+    },
+    "CasteriaGrenvelt.png": {
+      "status": "linked",
+      "edutextId": "C075"
+    },
+    "CastinaTempest.png": {
+      "status": "linked",
+      "edutextId": "C040"
+    },
+    "CeliaDminix.png": {
+      "status": "linked",
+      "edutextId": "C102"
+    },
+    "Diana.png": {
+      "status": "linked",
+      "edutextId": "C095",
+      "note": "初代ダイアナ。アテナ（C097）・レオナ（C098）とは別人。"
+    },
+    "ElForhaus.png": {
+      "status": "linked",
+      "edutextId": "C138"
+    },
+    "ElanaCeles.png": {
+      "status": "linked",
+      "edutextId": "C139"
+    },
+    "Elena.png": {
+      "status": "linked",
+      "edutextId": "C029"
+    },
+    "ElizabethLindberg.png": {
+      "status": "linked",
+      "edutextId": "C115"
+    },
+    "ElliotStrass.png": {
+      "status": "linked",
+      "edutextId": "C104"
+    },
+    "EriosWald.png": {
+      "status": "linked",
+      "edutextId": "C145",
+      "note": "edu Wiki の紐づけに従い C145（エリオス・ウォルド）。C112（エリオス・ヴァルト）は別人。"
+    },
+    "FallenAngel.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "Fariel.png": {
+      "status": "linked",
+      "edutextId": "C152"
+    },
+    "Fiona.png": {
+      "status": "linked",
+      "edutextId": "C015"
+    },
+    "FlameSpiritKing.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "FredericGabby.png": {
+      "status": "linked",
+      "edutextId": "C026"
+    },
+    "FrostGuardian.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "Gareth.png": {
+      "status": "linked",
+      "edutextId": "C018"
+    },
+    "Garo.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "worldedu の影の同盟リーダー。edu 側ローカルID W0006。"
+    },
+    "Gentaro.png": {
+      "status": "linked",
+      "edutextId": "C008"
+    },
+    "GeorgZima.png": {
+      "status": "linked",
+      "edutextId": "C016"
+    },
+    "Gil.png": {
+      "status": "linked",
+      "edutextId": "C038"
+    },
+    "Goldilocks.png": {
+      "status": "linked",
+      "edutextId": "C041"
+    },
+    "GotaUchida.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "kasuteriasan の内田郷太。名簿に未登録。"
+    },
+    "GraymondHauser.png": {
+      "status": "linked",
+      "edutextId": "C123"
+    },
+    "GuaradoBray.png": {
+      "status": "linked",
+      "edutextId": "C086"
+    },
+    "HansSturm.png": {
+      "status": "linked",
+      "edutextId": "C048"
+    },
+    "Ilmise.png": {
+      "status": "linked",
+      "edutextId": "C030"
+    },
+    "IreneDirector.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "IRIS_3 の Director Irene。C053 アイリーン・ウィットモア（Jen編）とは別人の可能性が高く、名簿に未登録。"
+    },
+    "Iris.png": {
+      "status": "linked",
+      "edutextId": "C014",
+      "note": "IRIS シリーズのアイリス。アイリス・ノヴァ（C106）は IrisNova.png。"
+    },
+    "IrisNova.png": {
+      "status": "linked",
+      "edutextId": "C106"
+    },
+    "IronGolem.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "Izumi.png": {
+      "status": "linked",
+      "edutextId": "C035"
+    },
+    "JakeGartner.png": {
+      "status": "linked",
+      "edutextId": "C045"
+    },
+    "JanVolsche.png": {
+      "status": "linked",
+      "edutextId": "C084"
+    },
+    "Jen.png": {
+      "status": "linked",
+      "edutextId": "C009"
+    },
+    "Jun.png": {
+      "status": "linked",
+      "edutextId": "C011"
+    },
+    "JunShirota.png": {
+      "status": "linked",
+      "edutextId": "C081"
+    },
+    "KarlaVelm.png": {
+      "status": "linked",
+      "edutextId": "C144"
+    },
+    "Katarina.png": {
+      "status": "linked",
+      "edutextId": "C043"
+    },
+    "KateClaudia.png": {
+      "status": "linked",
+      "edutextId": "C003",
+      "note": "初代ケイト・パットン（公称 Kate Claudia）。"
+    },
+    "KatePatton.png": {
+      "status": "linked",
+      "edutextId": "C004",
+      "note": "第二世代ケイト・パットン。"
+    },
+    "KofourieEvanhardheim.png": {
+      "status": "linked",
+      "edutextId": "C082"
+    },
+    "Kururu.png": {
+      "status": "linked",
+      "edutextId": "C090"
+    },
+    "Lastman.png": {
+      "status": "linked",
+      "edutextId": "C037"
+    },
+    "LaylaVirelNova.png": {
+      "status": "linked",
+      "edutextId": "C001"
+    },
+    "LeahCarter.png": {
+      "status": "linked",
+      "edutextId": "C019"
+    },
+    "Leon.png": {
+      "status": "linked",
+      "edutextId": "C031"
+    },
+    "LeviliaSerpentina.png": {
+      "status": "linked",
+      "edutextId": "C017"
+    },
+    "LianaSolis.png": {
+      "status": "linked",
+      "edutextId": "C122"
+    },
+    "LilithVane.png": {
+      "status": "linked",
+      "edutextId": "C137"
+    },
+    "LillieArdent.png": {
+      "status": "linked",
+      "edutextId": "C006",
+      "note": "第二世代リリー・アーデント。"
+    },
+    "LillieSteiner.png": {
+      "status": "linked",
+      "edutextId": "C005",
+      "note": "初代リリー（出生名 Lily Steiner）。"
+    },
+    "MadrisCarnel.png": {
+      "status": "linked",
+      "edutextId": "C124"
+    },
+    "MarieTheresia.png": {
+      "status": "linked",
+      "edutextId": "C088"
+    },
+    "MarinaBobbin.png": {
+      "status": "linked",
+      "edutextId": "C033"
+    },
+    "MasterVenom.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "IRIS の敵。edu 側ローカルID W0002。"
+    },
+    "MikaelGabrieli.png": {
+      "status": "linked",
+      "edutextId": "C021"
+    },
+    "MinaEurekaErnst.png": {
+      "status": "linked",
+      "edutextId": "C002"
+    },
+    "Miyushari.png": {
+      "status": "linked",
+      "edutextId": "C151"
+    },
+    "Myu.png": {
+      "status": "linked",
+      "edutextId": "C010"
+    },
+    "NathanCorind.png": {
+      "status": "linked",
+      "edutextId": "C111"
+    },
+    "NinigisKaras.png": {
+      "status": "linked",
+      "edutextId": "C025"
+    },
+    "NinnyOffenbach.png": {
+      "status": "linked",
+      "edutextId": "C007"
+    },
+    "PeresiaSeroTarinkov.png": {
+      "status": "linked",
+      "edutextId": "C076"
+    },
+    "PhantomWalker.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "Piatrino.png": {
+      "status": "linked",
+      "edutextId": "C028"
+    },
+    "RafaelDrake.png": {
+      "status": "linked",
+      "edutextId": "C118"
+    },
+    "Ray.png": {
+      "status": "needs-decision",
+      "edutextId": null,
+      "note": "候補が2人: C063 レイモンド・アシュフォード（Jen編）/ C109 レイモンド・ヴァンデルト（nebura）。どちらの肖像か決めて edutextId を入れる。"
+    },
+    "ReidKakizaki.png": {
+      "status": "linked",
+      "edutextId": "C044"
+    },
+    "RonanArthur.png": {
+      "status": "linked",
+      "edutextId": "C103"
+    },
+    "SebastianValerius.png": {
+      "status": "linked",
+      "edutextId": "C022"
+    },
+    "SebastresKarva.png": {
+      "status": "linked",
+      "edutextId": "C085"
+    },
+    "SerenaValeria.png": {
+      "status": "linked",
+      "edutextId": "C047"
+    },
+    "SheronJeras.png": {
+      "status": "linked",
+      "edutextId": "C023"
+    },
+    "ShinjiAkatsu.png": {
+      "status": "linked",
+      "edutextId": "C077"
+    },
+    "ShintaroMiyazaki.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "kasuteriasan の宮崎慎太郎。名簿に未登録。"
+    },
+    "ShioriUenishi.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "kasuteriasan の上西栞（上西菫 C079 の家族）。名簿に未登録。"
+    },
+    "ShuntaroSakaguchi.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "kasuteriasan の坂口俊太郎。名簿に未登録。"
+    },
+    "SitraCeles.png": {
+      "status": "linked",
+      "edutextId": "C070"
+    },
+    "SlimeDog.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "SlimeLeech.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "SlimeWoman.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "Jun and Slime の敵。edu 側ローカルID W0003。"
+    },
+    "SlimeWorm.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "StardustDragon.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "SumireUenishi.png": {
+      "status": "linked",
+      "edutextId": "C079"
+    },
+    "SylviaCrow.png": {
+      "status": "linked",
+      "edutextId": "C140"
+    },
+    "TelkinsWhiteberg.png": {
+      "status": "linked",
+      "edutextId": "C083"
+    },
+    "Temirtaron.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "worldedu。edu 側ローカルID W0004。"
+    },
+    "TimurShah.png": {
+      "status": "linked",
+      "edutextId": "C136"
+    },
+    "TinaGue.png": {
+      "status": "linked",
+      "edutextId": "C012",
+      "note": "旧ティナ/グエ共同項目の画像。edu Wiki はグエ（C012）に紐づけ。ティナ（C013）は別人で専用画像なし。"
+    },
+    "TomRezzia.png": {
+      "status": "linked",
+      "edutextId": "C087"
+    },
+    "VenomHydra.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "VictorVonAugusta.png": {
+      "status": "linked",
+      "edutextId": "C046"
+    },
+    "Vivietta.png": {
+      "status": "linked",
+      "edutextId": "C042"
+    },
+    "VoidKing.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "VoidReaper.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "Wadrina.png": {
+      "status": "linked",
+      "edutextId": "C024"
+    },
+    "WhiteNoise.png": {
+      "status": "linked",
+      "edutextId": "C153"
+    },
+    "Willie.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "IRIS_1 のアイリスの相棒。edu 側ローカルID W0001。"
+    },
+    "WormSnakeSlime.png": {
+      "status": "creature",
+      "edutextId": null,
+      "note": "人物名簿の対象外（敵・クリーチャー）。"
+    },
+    "Yeshibato.png": {
+      "status": "linked",
+      "edutextId": "C032"
+    },
+    "Yonik.png": {
+      "status": "linked",
+      "edutextId": "C036"
+    },
+    "YuiMari.png": {
+      "status": "linked",
+      "edutextId": "C092"
+    },
+    "YuumaAkashi.png": {
+      "status": "linked",
+      "edutextId": "C078"
+    },
+    "ZenYazaki.png": {
+      "status": "linked",
+      "edutextId": "C080"
+    },
+    "Zena.png": {
+      "status": "not-in-edutext",
+      "edutextId": null,
+      "note": "worldedu のマトリカル改革。edu 側ローカルID W0005。"
+    }
+  }
+}

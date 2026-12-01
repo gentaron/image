@@ -1,0 +1,615 @@
+# EDUText 名簿との対応状況
+
+`scripts/sync_edutext.py` が生成するファイル。手で編集しない（直すときは `portrait-links.json`）。
+
+- 名簿: `gentaron/edutext/character-names_EN.txt` @ `fbf9d58`（1874 人）
+- 画像: 128 枚 — 紐づけ済み 101 / 要判断 1 / 名簿外の人物 10 / 敵・クリーチャー 16
+
+## 区分ごとのカバー率
+
+| 区分 | 人数 | 画像あり |
+| --- | ---: | ---: |
+| AURALIS and principal cast | 16 | 12 |
+| Iris and Crescent | 40 | 40 |
+| Jen's circle | 20 | 0 |
+| Jun and Sitra-Celes | 7 | 1 |
+| Casteria and Earth | 21 | 18 |
+| Diana's eras | 5 | 1 |
+| History and civilizations | 66 | 23 |
+| Gentaro's circle | 5 | 0 |
+| Layla's circle | 1 | 0 |
+| Crossover appearances | 5 | 0 |
+| New cast: naming-style and philosophy expansion, 2026-11-27 | 488 | 6 |
+| E528 population expansion: 1200 new people | 1200 | 0 |
+
+## 紐づけを待っている画像
+
+| ファイル | 状態 | メモ |
+| --- | --- | --- |
+| Araki.png | not-in-edutext | kasuteriasan の荒木先輩。名簿に未登録。 |
+| Garo.png | not-in-edutext | worldedu の影の同盟リーダー。edu 側ローカルID W0006。 |
+| GotaUchida.png | not-in-edutext | kasuteriasan の内田郷太。名簿に未登録。 |
+| IreneDirector.png | not-in-edutext | IRIS_3 の Director Irene。C053 アイリーン・ウィットモア（Jen編）とは別人の可能性が高く、名簿に未登録。 |
+| Ray.png | needs-decision | 候補が2人: C063 レイモンド・アシュフォード（Jen編）/ C109 レイモンド・ヴァンデルト（nebura）。どちらの肖像か決めて edutextId を入れる。 |
+| ShintaroMiyazaki.png | not-in-edutext | kasuteriasan の宮崎慎太郎。名簿に未登録。 |
+| ShioriUenishi.png | not-in-edutext | kasuteriasan の上西栞（上西菫 C079 の家族）。名簿に未登録。 |
+| ShuntaroSakaguchi.png | not-in-edutext | kasuteriasan の坂口俊太郎。名簿に未登録。 |
+| Temirtaron.png | not-in-edutext | worldedu。edu 側ローカルID W0004。 |
+| Willie.png | not-in-edutext | IRIS_1 のアイリスの相棒。edu 側ローカルID W0001。 |
+| Zena.png | not-in-edutext | worldedu のマトリカル改革。edu 側ローカルID W0005。 |
+
+## 画像がない主要キャスト（E528 人口拡張を除く）
+
+- C013 Cristina Valletti（ティナ）
+- C156 Lyla Bellamy（ライラ）
+- C157 Jamal Hakim（ジャマル）
+- C158 Marcus Whitlock（マーカス）
+- C050 Josephine Hartwell（ジョー）
+- C051 Elisa Moretti（エリサ）
+- C052 Vanessa Blackthorne（ヴァネッサ）
+- C053 Irene Whitmore（アイリーン）
+- C054 Karin Lindholm（カリン）
+- C055 Menas Vosk（メナス）
+- C056 Naxen Veyler（ナクセン）
+- C057 Carolina Vento（リナ）
+- C058 Laura Winslow（ローリー）
+- C059 Vaira Thorne（ヴァイラ）
+- C060 Yormi Saarinen（ヨルミ）
+- C061 Maxime Delvaux（マックス）
+- C062 Naxine Vesper（ナクシーン）
+- C063 Raymond Ashford（レイ）
+- C064 Zara Hadid（ザラ）
+- C065 Alison Fairchild（アリー）
+- C066 Jessica Marlowe（ジェシカ）
+- C067 Marina Delacour（マリーナ（ジェン編））
+- C154 Rowan Hale（ロウ）
+- C155 Raylia Vauclaire（レイリア）
+- C068 Elisabeth von Ahren（エリーゼ）
+- C069 Karl Bergmann（カール）
+- C071 Elegia Vulcanis（エレジア）
+- C072 Lilia Varennes（リリア）
+- C073 Maria Severini（マリア）
+- C074 Medusa（メデューサ）
+- C089 Tellur Hermite（テルル・エルミート）
+- C091 Norma Eberhardt（ノルマ）
+- C094 Ilya Fadeyev（ファデーエフ）
+- C096 Albrecht von Linden（アルブレヒト）
+- C097 Athena Diana Immortalis（アテナ・ダイアナ・インモータリス）
+- C098 Leona Artemisia Diana（レオナ・アルテミシア・ダイアナ）
+- C099 Friedrich Falkenstein（フリッツ）
+- C101 Allen Crawford（アレン・クロフォード）
+- C105 Katrina Veiros（カトリーナ・ヴェイロス）
+- C108 Helios Vora（ヘリオス・ヴォラ）
+- C109 Raymond Vandelt（レイ・ヴァンデルト）
+- C110 Darius Sevan（ダリウス・セヴァン）
+- C112 Elios Walt（エリオス・ヴァルト）
+- C116 Chrono Varent（クロノ・ヴァーレント）
+- C117 Adrian Lang（アドリアン・ラング）
+- C119 Grimm Dargos（グリム・ダルゴス）
+- C120 Maxim Verd（マクシム・ヴェルド）
+- C121 Azel Dalt（アゼル・ダルト）
+- C125 Lyla Varsity（ライラ・ヴァーシティ）
+- C126 Samuel Jones（サムエル・ジョーンズ）
+- C127 Dahlia Gheraldi（ダリア・ケラルディ）
+- C128 Liam Crane（リアム・クレイン）
+- C129 Saira Ellman（サイラ・エルマン）
+- C130 Karim Vargas（カリム・ヴァルガス）
+- C131 Thales Altios（タレス・アルティオス）
+- C132 Isabella Khan（イザベラ・カーン）
+- C133 Vairon Deax（ヴァイロン・デアクス）
+- C134 Quincius Valerion（クインシアス（マスター））
+- C135 Verna Kailas（ヴェルナ・カイラス）
+- C142 Maria Forlhaus（マリア・フォルハウス）
+- C160 Linda Eckhardt（リンダ）
+- C161 Yoshiro Saeki（ヨシロウ）
+- C162 Clementine Voss（クレメンタイン）
+- C163 Ulysses（オメガ＝ユリシス）
+- C164 Elisabeth Adler（リサ）
+- C165 Seraphina Veil（サイファー）
+- C166 Ishros（イシュロス）
+- C167 Valfa（ヴァルファ）
+- C168 Quvaris（クヴァリス）
+- C169 Julian Vesque（ジェスター）
+- C170 Floyd Mercer（フロイド）
+- C171 Titus Ferrum（タウラス）
+- C172 Ariadne Vale（アリエス）
+- C173 Aurora（オーロラ）
+- C174 Aristas（アリスタス）
+- C175 Kane（ケイン（ジャスティスセブン））
+- C176 Cygnus（シグナス）
+- C177 Elysion（エリシオン（ジャスティスセブン））
+- C178 Omega（オメガ（ジャスティスセブン））
+- C179 Callisto（カリスト）
+- C146 Orolan Valgard（オーローン）
+- C147 Taldar Eisenwolf（タルダー）
+- C148 Arpa Vaara（アーパ）
+- C149 Ayaka Kiryu（アヤカ（ゲンタロウ編））
+- C180 Mari Takasugi（Mari Takasugi）
+- C150 Elijah Hale（イーライ）
+- C182 Nico Robin（ニコ・ロビン）
+- C183 Nami（ナミ）
+- C184 Sakura Haruno（春野サクラ）
+- C185 Rangiku Matsumoto（松本乱菊）
+- C186 Boa Hancock（ボア・ハンコック）
+- C193 Siyuan Zheng（Zheng Siyuan）
+- C194 Yunshu Lin（Lin Yunshu）
+- C195 Wenbo Xu（Xu Wenbo）
+- C196 Anning Luo（Luo Anning）
+- C197 Mingche Luo（Luo Mingche）
+- C198 Ruoheng Chen（Chen Ruoheng）
+- C199 Yuwei Xu（Xu Yuwei）
+- C200 Ziyu Shen（Shen Ziyu）
+- C201 Jingxing Tang（Tang Jingxing）
+- C202 Qingyao Zhou（Zhou Qingyao）
+- C203 Siyuan Liang（Liang Siyuan）
+- C204 Yunshu Zheng（Zheng Yunshu）
+- C205 Wenbo Lin（Lin Wenbo）
+- C206 Anning Xu（Xu Anning）
+- C207 Seo-yun Kim（Kim Seo-yun）
+- C208 Ji-u Choi（Choi Ji-u）
+- C209 Ha-jun Yun（Yun Ha-jun）
+- C210 Min-jae Oh（Oh Min-jae）
+- C211 Seo-hyeon Park（Park Seo-hyeon）
+- C212 Ye-rin Kang（Kang Ye-rin）
+- C213 Do-yun Han（Han Do-yun）
+- C214 Jun-seo Lee（Lee Jun-seo）
+- C215 Hye-won Jeong（Jeong Hye-won）
+- C216 Yu-jin Jo（Jo Yu-jin）
+- C217 Seo-yun Jo（Jo Seo-yun）
+- C218 Ji-u Kim（Kim Ji-u）
+- C219 Ha-jun Choi（Choi Ha-jun）
+- C220 Min-jae Yun（Yun Min-jae）
+- C221 Seo-hyeon Oh（Oh Seo-hyeon）
+- C222 Ye-rin Park（Park Ye-rin）
+- C223 Do-yun Kang（Kang Do-yun）
+- C224 Jun-seo Han（Han Jun-seo）
+- C225 Hye-won Lee（Lee Hye-won）
+- C226 Yu-jin Jeong（Jeong Yu-jin）
+- C227 Minh Nguyễn（Nguyễn Minh）
+- C228 Linh Phạm（Phạm Linh）
+- C229 Hạnh Vũ（Vũ Hạnh）
+- C230 An Đỗ（Đỗ An）
+- C231 Quang Lê（Lê Quang）
+- C232 Thủy Phan（Phan Thủy）
+- C233 Hải Bùi（Bùi Hải）
+- C234 Phương Trần（Trần Phương）
+- C235 Dũng Hoàng（Hoàng Dũng）
+- C236 Mai Đặng（Đặng Mai）
+- C237 Minh Đặng（Đặng Minh）
+- C238 Linh Nguyễn（Nguyễn Linh）
+- C239 Hạnh Phạm（Phạm Hạnh）
+- C240 An Vũ（Vũ An）
+- C241 Quang Đỗ（Đỗ Quang）
+- C242 Thủy Lê（Lê Thủy）
+- C243 Hải Phan（Phan Hải）
+- C244 Phương Bùi（Bùi Phương）
+- C245 Dũng Trần（Trần Dũng）
+- C246 Mai Hoàng（Hoàng Mai）
+- C247 Narin Wongsiri（Narin Wongsiri）
+- C248 Pimchanok Thepsak（Pimchanok Thepsak）
+- C249 Thira Prasatkun（Thira Prasatkun）
+- C250 Nattaya Wongphak（Nattaya Wongphak）
+- C251 Anan Suksawat（Anan Suksawat）
+- C252 Parin Saetang（Parin Saetang）
+- C253 Kanya Bunmi（Kanya Bunmi）
+- C254 Suriya Chaiwat（Suriya Chaiwat）
+- C255 Wichai Rattanaphon（Wichai Rattanaphon）
+- C256 Siriporn Sirikhun（Siriporn Sirikhun）
+- C257 Narin Sirikhun（Narin Sirikhun）
+- C258 Pimchanok Wongsiri（Pimchanok Wongsiri）
+- C259 Thira Thepsak（Thira Thepsak）
+- C260 Nattaya Prasatkun（Nattaya Prasatkun）
+- C261 Anan Wongphak（Anan Wongphak）
+- C262 Parin Suksawat（Parin Suksawat）
+- C263 Kanya Saetang（Kanya Saetang）
+- C264 Suriya Bunmi（Suriya Bunmi）
+- C265 Wichai Chaiwat（Wichai Chaiwat）
+- C266 Siriporn Rattanaphon（Siriporn Rattanaphon）
+- C267 Nur Aliya（Nur Aliya）
+- C268 Siti Hana（Siti Hana）
+- C269 Nur Safiya（Nur Safiya）
+- C270 Ain Nadira（Ain Nadira）
+- C271 Puteri Amina（Puteri Amina）
+- C272 Muhammad Iman（Muhammad Iman）
+- C273 Ahmad Hakim（Ahmad Hakim）
+- C274 Mohamad Faris（Mohamad Faris）
+- C275 Amir Hafiz（Amir Hafiz）
+- C276 Arif Danial（Arif Danial）
+- C277 Nur Izza（Nur Izza）
+- C278 Siti Maryam（Siti Maryam）
+- C279 Nur Raihana（Nur Raihana）
+- C280 Ain Hafiza（Ain Hafiza）
+- C281 Puteri Sofia（Puteri Sofia）
+- C282 Muhammad Irfan（Muhammad Irfan）
+- C283 Ahmad Zaki（Ahmad Zaki）
+- C284 Mohamad Aqil（Mohamad Aqil）
+- C285 Amir Luqman（Amir Luqman）
+- C286 Arif Ilyas（Arif Ilyas）
+- C287 Ayu Prameswari（Ayu Prameswari）
+- C288 Dewi Laras（Dewi Laras）
+- C289 Ratri Utami（Ratri Utami）
+- C290 Sinta Maharani（Sinta Maharani）
+- C291 Putri Anindya（Putri Anindya）
+- C292 Bima Pratama（Bima Pratama）
+- C293 Ardi Saputra（Ardi Saputra）
+- C294 Bayu Wijaya（Bayu Wijaya）
+- C295 Dimas Prasetyo（Dimas Prasetyo）
+- C296 Reza Maulana（Reza Maulana）
+- C297 Ayu Kencana（Ayu Kencana）
+- C298 Dewi Anggraini（Dewi Anggraini）
+- C299 Ratri Sekar（Ratri Sekar）
+- C300 Sinta Pratiwi（Sinta Pratiwi）
+- C301 Putri Kirana（Putri Kirana）
+- C302 Bima Aditya（Bima Aditya）
+- C303 Ardi Nugroho（Ardi Nugroho）
+- C304 Bayu Raharjo（Bayu Raharjo）
+- C305 Dimas Wahyudi（Dimas Wahyudi）
+- C306 Reza Haryanto（Reza Haryanto）
+- C307 Amaya Malasigan（Amaya Malasigan）
+- C308 Ligaya Reyes（Ligaya Reyes）
+- C309 Mayla Bautista（Mayla Bautista）
+- C310 Dalisay Agbayani（Dalisay Agbayani）
+- C311 Isabel Santos（Isabel Santos）
+- C312 Andres Abaya（Andres Abaya）
+- C313 Lakan Castillo（Lakan Castillo）
+- C314 Gabriel Dela Peña（Gabriel Dela Peña）
+- C315 Mateo Magbanua（Mateo Magbanua）
+- C316 Renato Manalo（Renato Manalo）
+- C317 Amaya Manalo（Amaya Manalo）
+- C318 Ligaya Malasigan（Ligaya Malasigan）
+- C319 Mayla Reyes（Mayla Reyes）
+- C320 Dalisay Bautista（Dalisay Bautista）
+- C321 Isabel Agbayani（Isabel Agbayani）
+- C322 Andres Santos（Andres Santos）
+- C323 Lakan Abaya（Lakan Abaya）
+- C324 Gabriel Castillo（Gabriel Castillo）
+- C325 Mateo Dela Peña（Mateo Dela Peña）
+- C326 Renato Magbanua（Renato Magbanua）
+- C327 Aung Min（Aung Min）
+- C328 Mya Thinn（Mya Thinn）
+- C329 Htet Naing（Htet Naing）
+- C330 Su Myat（Su Myat）
+- C331 Thiri Mon（Thiri Mon）
+- C332 Zaw Lin（Zaw Lin）
+- C333 Nilar Win（Nilar Win）
+- C334 Khaing Zar（Khaing Zar）
+- C335 Min Htet（Min Htet）
+- C336 May Cho（May Cho）
+- C337 Aung Phyo（Aung Phyo）
+- C338 Mya Nwe（Mya Nwe）
+- C339 Htet Aung（Htet Aung）
+- C340 Su Chit（Su Chit）
+- C341 Thiri Oo（Thiri Oo）
+- C342 Zaw Thein（Zaw Thein）
+- C343 Nilar Moe（Nilar Moe）
+- C344 Khaing Win（Khaing Win）
+- C345 Min Soe（Min Soe）
+- C346 May Su（May Su）
+- C347 Sophea Sok（Sok Sophea）
+- C348 Dara Heng（Heng Dara）
+- C349 Sokun Sam（Sam Sokun）
+- C350 Chantha Pen（Pen Chantha）
+- C351 Vibol Chea（Chea Vibol）
+- C352 Sophal Meng（Meng Sophal）
+- C353 Rachana Thuy（Thuy Rachana）
+- C354 Pisey Chan（Chan Pisey）
+- C355 Chanly Lim（Lim Chanly）
+- C356 Samnang Kim（Kim Samnang）
+- C357 Sophea Kim（Kim Sophea）
+- C358 Dara Sok（Sok Dara）
+- C359 Sokun Heng（Heng Sokun）
+- C360 Chantha Sam（Sam Chantha）
+- C361 Vibol Pen（Pen Vibol）
+- C362 Sophal Chea（Chea Sophal）
+- C363 Rachana Meng（Meng Rachana）
+- C364 Pisey Thuy（Thuy Pisey）
+- C365 Chanly Chan（Chan Chanly）
+- C366 Samnang Lim（Lim Samnang）
+- C367 Khamla Sisavath（Khamla Sisavath）
+- C368 Bounmy Xaynhasone（Bounmy Xaynhasone）
+- C369 Daovong Silavong（Daovong Silavong）
+- C370 Vilai Keomany（Vilai Keomany）
+- C371 Noi Vongvichit（Noi Vongvichit）
+- C372 Sisavanh Vongphachan（Sisavanh Vongphachan）
+- C373 Vansay Chanthavong（Vansay Chanthavong）
+- C374 Souksavanh Phanyavong（Souksavanh Phanyavong）
+- C375 Khampheng Phoumsavanh（Khampheng Phoumsavanh）
+- C376 Manee Inthavong（Manee Inthavong）
+- C377 Khamla Inthavong（Khamla Inthavong）
+- C378 Bounmy Sisavath（Bounmy Sisavath）
+- C379 Daovong Xaynhasone（Daovong Xaynhasone）
+- C380 Vilai Silavong（Vilai Silavong）
+- C381 Noi Keomany（Noi Keomany）
+- C382 Sisavanh Vongvichit（Sisavanh Vongvichit）
+- C383 Vansay Vongphachan（Vansay Vongphachan）
+- C384 Souksavanh Chanthavong（Souksavanh Chanthavong）
+- C385 Khampheng Phanyavong（Khampheng Phanyavong）
+- C386 Manee Phoumsavanh（Manee Phoumsavanh）
+- C387 Baterdene Nomin（Baterdene Nomin）
+- C388 Enkhbat Saruul（Enkhbat Saruul）
+- C389 Ganbold Anu（Ganbold Anu）
+- C390 Tuvshin Bolor（Tuvshin Bolor）
+- C391 Monkhbayar Soyol（Monkhbayar Soyol）
+- C392 Otgonbayar Tergel（Otgonbayar Tergel）
+- C393 Davaasuren Bilguun（Davaasuren Bilguun）
+- C394 Erdene Batzorig（Erdene Batzorig）
+- C395 Naranbaatar Enkhjin（Naranbaatar Enkhjin）
+- C396 Tsogt Temuulen（Tsogt Temuulen）
+- C397 Baterdene Monkhjin（Baterdene Monkhjin）
+- C398 Enkhbat Altan（Enkhbat Altan）
+- C399 Ganbold Oyun（Ganbold Oyun）
+- C400 Tuvshin Uyanga（Tuvshin Uyanga）
+- C401 Monkhbayar Amar（Monkhbayar Amar）
+- C402 Otgonbayar Enkhtaivan（Otgonbayar Enkhtaivan）
+- C403 Davaasuren Tuya（Davaasuren Tuya）
+- C404 Erdene Saikhan（Erdene Saikhan）
+- C405 Naranbaatar Od（Naranbaatar Od）
+- C406 Tsogt Bayar（Tsogt Bayar）
+- C407 Aigerim Sarinov（Aigerim Sarinov）
+- C408 Dana Karimov（Dana Karimov）
+- C409 Ainur Omarov（Ainur Omarov）
+- C410 Tomiris Tolebaev（Tomiris Tolebaev）
+- C411 Altynai Muratov（Altynai Muratov）
+- C412 Arman Nurgaliyev（Arman Nurgaliyev）
+- C413 Nurlan Zhakipov（Nurlan Zhakipov）
+- C414 Askar Abdulin（Askar Abdulin）
+- C415 Dias Isayev（Dias Isayev）
+- C416 Yerlan Saparov（Yerlan Saparov）
+- C417 Aigerim Saparov（Aigerim Saparov）
+- C418 Dana Sarinov（Dana Sarinov）
+- C419 Ainur Karimov（Ainur Karimov）
+- C420 Tomiris Omarov（Tomiris Omarov）
+- C421 Altynai Tolebaev（Altynai Tolebaev）
+- C422 Arman Muratov（Arman Muratov）
+- C423 Nurlan Nurgaliyev（Nurlan Nurgaliyev）
+- C424 Askar Zhakipov（Askar Zhakipov）
+- C425 Dias Abdulin（Dias Abdulin）
+- C426 Yerlan Isayev（Yerlan Isayev）
+- C427 Dilnoza Alimov（Dilnoza Alimov）
+- C428 Nigora Sayidov（Nigora Sayidov）
+- C429 Maftuna Ibragimov（Maftuna Ibragimov）
+- C430 Gulnora Rustamov（Gulnora Rustamov）
+- C431 Sevinch Yusupov（Sevinch Yusupov）
+- C432 Jasur Qodirov（Jasur Qodirov）
+- C433 Bekzod Usmonov（Bekzod Usmonov）
+- C434 Oybek Rahimov（Oybek Rahimov）
+- C435 Umid Abdullayev（Umid Abdullayev）
+- C436 Temur Toshmatov（Temur Toshmatov）
+- C437 Dilnoza Toshmatov（Dilnoza Toshmatov）
+- C438 Nigora Alimov（Nigora Alimov）
+- C439 Maftuna Sayidov（Maftuna Sayidov）
+- C440 Gulnora Ibragimov（Gulnora Ibragimov）
+- C441 Sevinch Rustamov（Sevinch Rustamov）
+- C442 Jasur Yusupov（Jasur Yusupov）
+- C443 Bekzod Qodirov（Bekzod Qodirov）
+- C444 Oybek Usmonov（Oybek Usmonov）
+- C445 Umid Rahimov（Umid Rahimov）
+- C446 Temur Abdullayev（Temur Abdullayev）
+- C447 Ananya Verma（Ananya Verma）
+- C448 Meera Mehta（Meera Mehta）
+- C449 Isha Saxena（Isha Saxena）
+- C450 Kavya Mathur（Kavya Mathur）
+- C451 Nandini Malhotra（Nandini Malhotra）
+- C452 Aditya Chopra（Aditya Chopra）
+- C453 Arjun Khanna（Arjun Khanna）
+- C454 Nikhil Sharma（Nikhil Sharma）
+- C455 Vivek Bhatnagar（Vivek Bhatnagar）
+- C456 Rohan Desai（Rohan Desai）
+- C457 Ananya Desai（Ananya Desai）
+- C458 Meera Verma（Meera Verma）
+- C459 Isha Mehta（Isha Mehta）
+- C460 Kavya Saxena（Kavya Saxena）
+- C461 Nandini Mathur（Nandini Mathur）
+- C462 Aditya Malhotra（Aditya Malhotra）
+- C463 Arjun Chopra（Arjun Chopra）
+- C464 Nikhil Khanna（Nikhil Khanna）
+- C465 Vivek Sharma（Vivek Sharma）
+- C466 Rohan Bhatnagar（Rohan Bhatnagar）
+- C467 Anitha Karpagam（Anitha Karpagam）
+- C468 Kayalvizhi（Kayalvizhi）
+- C469 Thenmozhi（Thenmozhi）
+- C470 Nila Selvi（Nila Selvi）
+- C471 Yazhini（Yazhini）
+- C472 Arulmozhi（Arulmozhi）
+- C473 Kathiravan（Kathiravan）
+- C474 Mugilan（Mugilan）
+- C475 Inban（Inban）
+- C476 Vetrichelvan（Vetrichelvan）
+- C477 Kanimozhi（Kanimozhi）
+- C478 Senthamarai（Senthamarai）
+- C479 Malarvizhi（Malarvizhi）
+- C480 Isaiselvi（Isaiselvi）
+- C481 Amudha（Amudha）
+- C482 Arivazhagan（Arivazhagan）
+- C483 Ilango（Ilango）
+- C484 Senthil（Senthil）
+- C485 Selvakumar（Selvakumar）
+- C486 Ezhilan（Ezhilan）
+- C487 Ananda Basu（Ananda Basu）
+- C488 Arindam Roy（Arindam Roy）
+- C489 Ritwik Mitra（Ritwik Mitra）
+- C490 Subir Majumdar（Subir Majumdar）
+- C491 Dipankar Datta（Dipankar Datta）
+- C492 Riya Ghosh（Riya Ghosh）
+- C493 Shreya Chakrabarti（Shreya Chakrabarti）
+- C494 Mou Sen（Mou Sen）
+- C495 Anurima Saha（Anurima Saha）
+- C496 Ishita Pal（Ishita Pal）
+- C497 Ananda Pal（Ananda Pal）
+- C498 Arindam Basu（Arindam Basu）
+- C499 Ritwik Roy（Ritwik Roy）
+- C500 Subir Mitra（Subir Mitra）
+- C501 Dipankar Majumdar（Dipankar Majumdar）
+- C502 Riya Datta（Riya Datta）
+- C503 Shreya Ghosh（Shreya Ghosh）
+- C504 Mou Chakrabarti（Mou Chakrabarti）
+- C505 Anurima Sen（Anurima Sen）
+- C506 Ishita Saha（Ishita Saha）
+- C507 Aaliya Ansari（Aaliya Ansari）
+- C508 Zainab Siddiqui（Zainab Siddiqui）
+- C509 Mahira Butt（Mahira Butt）
+- C510 Hira Farooqi（Hira Farooqi）
+- C511 Sana Malik（Sana Malik）
+- C512 Aarif Khan（Aarif Khan）
+- C513 Bilal Chaudhry（Bilal Chaudhry）
+- C514 Fahad Raza（Fahad Raza）
+- C515 Hamza Qureshi（Hamza Qureshi）
+- C516 Usman Sheikh（Usman Sheikh）
+- C517 Aaliya Sheikh（Aaliya Sheikh）
+- C518 Zainab Ansari（Zainab Ansari）
+- C519 Mahira Siddiqui（Mahira Siddiqui）
+- C520 Hira Butt（Hira Butt）
+- C521 Sana Farooqi（Sana Farooqi）
+- C522 Aarif Malik（Aarif Malik）
+- C523 Bilal Khan（Bilal Khan）
+- C524 Fahad Chaudhry（Fahad Chaudhry）
+- C525 Hamza Raza（Hamza Raza）
+- C526 Usman Qureshi（Usman Qureshi）
+- C527 Anahita Farhadi（Anahita Farhadi）
+- C528 Niloufar Rahimi（Niloufar Rahimi）
+- C529 Parisa Mehrabi（Parisa Mehrabi）
+- C530 Roya Sharifi（Roya Sharifi）
+- C531 Shadi Darvish（Shadi Darvish）
+- C532 Arash Bahrami（Arash Bahrami）
+- C533 Kian Jafari（Kian Jafari）
+- C534 Navid Azadi（Navid Azadi）
+- C535 Omid Sadeghi（Omid Sadeghi）
+- C536 Siavash Naderi（Siavash Naderi）
+- C537 Anahita Naderi（Anahita Naderi）
+- C538 Niloufar Farhadi（Niloufar Farhadi）
+- C539 Parisa Rahimi（Parisa Rahimi）
+- C540 Roya Mehrabi（Roya Mehrabi）
+- C541 Shadi Sharifi（Shadi Sharifi）
+- C542 Arash Darvish（Arash Darvish）
+- C543 Kian Bahrami（Kian Bahrami）
+- C544 Navid Jafari（Navid Jafari）
+- C545 Omid Azadi（Omid Azadi）
+- C546 Siavash Sadeghi（Siavash Sadeghi）
+- C547 Aylin Kaya（Aylin Kaya）
+- C548 Elif Arslan（Elif Arslan）
+- C549 Deniz Şen（Deniz Şen）
+- C550 Selin Kaplan（Selin Kaplan）
+- C551 Zeynep Yılmaz（Zeynep Yılmaz）
+- C552 Emre Koç（Emre Koç）
+- C553 Kerem Güneş（Kerem Güneş）
+- C554 Mert Demir（Mert Demir）
+- C555 Barış Aydın（Barış Aydın）
+- C556 Onur Özkan（Onur Özkan）
+- C557 Aylin Özkan（Aylin Özkan）
+- C558 Elif Kaya（Elif Kaya）
+- C559 Deniz Arslan（Deniz Arslan）
+- C560 Selin Şen（Selin Şen）
+- C561 Zeynep Kaplan（Zeynep Kaplan）
+- C562 Emre Yılmaz（Emre Yılmaz）
+- C563 Kerem Koç（Kerem Koç）
+- C564 Mert Güneş（Mert Güneş）
+- C565 Barış Demir（Barış Demir）
+- C566 Onur Aydın（Onur Aydın）
+- C567 Amal Haddad（Amal Haddad）
+- C568 Nur Khalil（Nur Khalil）
+- C569 Salma Mazroui（Salma Mazroui）
+- C570 Reem Bakri（Reem Bakri）
+- C571 Maryam Mansour（Maryam Mansour）
+- C572 Sami Hamdan（Sami Hamdan）
+- C573 Nadim Shami（Nadim Shami）
+- C574 Yusuf Najjar（Yusuf Najjar）
+- C575 Tariq Salem（Tariq Salem）
+- C576 Zayd Sabbagh（Zayd Sabbagh）
+- C577 Amal Sabbagh（Amal Sabbagh）
+- C578 Nur Haddad（Nur Haddad）
+- C579 Salma Khalil（Salma Khalil）
+- C580 Reem Mazroui（Reem Mazroui）
+- C581 Maryam Bakri（Maryam Bakri）
+- C582 Sami Mansour（Sami Mansour）
+- C583 Nadim Hamdan（Nadim Hamdan）
+- C584 Yusuf Shami（Yusuf Shami）
+- C585 Tariq Najjar（Tariq Najjar）
+- C586 Zayd Salem（Zayd Salem）
+- C587 Adeola Akindele（Adeola Akindele）
+- C588 Abiola Olaniyan（Abiola Olaniyan）
+- C589 Temitope Akintola（Temitope Akintola）
+- C590 Folashade Balogun（Folashade Balogun）
+- C591 Oluwaseun Adeyemi（Oluwaseun Adeyemi）
+- C592 Adebayo Adegoke（Adebayo Adegoke）
+- C593 Babatunde Adeniran（Babatunde Adeniran）
+- C594 Oluwafemi Ogunleye（Oluwafemi Ogunleye）
+- C595 Ayodele Adebanjo（Ayodele Adebanjo）
+- C596 Adekunle Olaosebikan（Adekunle Olaosebikan）
+- C597 Adeola Olaosebikan（Adeola Olaosebikan）
+- C598 Abiola Akindele（Abiola Akindele）
+- C599 Temitope Olaniyan（Temitope Olaniyan）
+- C600 Folashade Akintola（Folashade Akintola）
+- C601 Oluwaseun Balogun（Oluwaseun Balogun）
+- C602 Adebayo Adeyemi（Adebayo Adeyemi）
+- C603 Babatunde Adegoke（Babatunde Adegoke）
+- C604 Oluwafemi Adeniran（Oluwafemi Adeniran）
+- C605 Ayodele Ogunleye（Ayodele Ogunleye）
+- C606 Adekunle Adebanjo（Adekunle Adebanjo）
+- C607 Chiamaka Okoro（Chiamaka Okoro）
+- C608 Adaeze Obi（Adaeze Obi）
+- C609 Chinenye Okonkwo（Chinenye Okonkwo）
+- C610 Uchenna Oji（Uchenna Oji）
+- C611 Ebere Okeke（Ebere Okeke）
+- C612 Chukwuemeka Eze（Chukwuemeka Eze）
+- C613 Obinna Ani（Obinna Ani）
+- C614 Ikenna Okafor（Ikenna Okafor）
+- C615 Chidi Onuoha（Chidi Onuoha）
+- C616 Nnamdi Nwankwo（Nnamdi Nwankwo）
+- C617 Chiamaka Nwankwo（Chiamaka Nwankwo）
+- C618 Adaeze Okoro（Adaeze Okoro）
+- C619 Chinenye Obi（Chinenye Obi）
+- C620 Uchenna Okonkwo（Uchenna Okonkwo）
+- C621 Ebere Oji（Ebere Oji）
+- C622 Chukwuemeka Okeke（Chukwuemeka Okeke）
+- C623 Obinna Eze（Obinna Eze）
+- C624 Ikenna Ani（Ikenna Ani）
+- C625 Chidi Okafor（Chidi Okafor）
+- C626 Nnamdi Onuoha（Nnamdi Onuoha）
+- C627 Amani Masoud（Amani Masoud）
+- C628 Neema Mkapa（Neema Mkapa）
+- C629 Zuri Mussa（Zuri Mussa）
+- C630 Rehema Mwakiya（Rehema Mwakiya）
+- C631 Faraja Musila（Faraja Musila）
+- C632 Juma Mwaigoga（Juma Mwaigoga）
+- C633 Baraka Mwambiri（Baraka Mwambiri）
+- C634 Salim Mwangi（Salim Mwangi）
+- C635 Hamisi Mwaka（Hamisi Mwaka）
+- C636 Mwinyi Majuba（Mwinyi Majuba）
+- C637 Amani Majuba（Amani Majuba）
+- C638 Neema Masoud（Neema Masoud）
+- C639 Zuri Mkapa（Zuri Mkapa）
+- C640 Rehema Mussa（Rehema Mussa）
+- C641 Faraja Mwakiya（Faraja Mwakiya）
+- C642 Juma Musila（Juma Musila）
+- C643 Baraka Mwaigoga（Baraka Mwaigoga）
+- C644 Salim Mwambiri（Salim Mwambiri）
+- C645 Hamisi Mwangi（Hamisi Mwangi）
+- C646 Mwinyi Mwaka（Mwinyi Mwaka）
+- C647 Selam Tesfaye（Selam Tesfaye）
+- C648 Meron Getachew（Meron Getachew）
+- C649 Bethelehem Abebe（Bethelehem Abebe）
+- C650 Hiwot Kebede（Hiwot Kebede）
+- C651 Mahlet Tadesse（Mahlet Tadesse）
+- C652 Dawit Mekonnen（Dawit Mekonnen）
+- C653 Yonas Berhanu（Yonas Berhanu）
+- C654 Samson Alemayehu（Samson Alemayehu）
+- C655 Abenezer Haile（Abenezer Haile）
+- C656 Nahom Desta（Nahom Desta）
+- C657 Selam Assefa（Selam Assefa）
+- C658 Meron Wolde（Meron Wolde）
+- C659 Bethelehem Gebre（Bethelehem Gebre）
+- C660 Hiwot Ayale（Hiwot Ayale）
+- C661 Mahlet Fikru（Mahlet Fikru）
+- C662 Dawit Girma（Dawit Girma）
+- C663 Yonas Zeleke（Yonas Zeleke）
+- C664 Samson Debebe（Samson Debebe）
+- C665 Abenezer Mengistu（Abenezer Mengistu）
+- C666 Nahom Addis（Nahom Addis）
+- C667 Lucía Mendoza Rojas（Lucía Mendoza Rojas）
+- C668 Marisol Morales Díaz（Marisol Morales Díaz）
+- C669 Inés Aguilar Mejía（Inés Aguilar Mejía）
+- C670 Sofía Quispe Vega（Sofía Quispe Vega）
+- C671 Mateo Vargas León（Mateo Vargas León）
+- C672 Emiliano Cárdenas Montero（Emiliano Cárdenas Montero）
+- C673 Gael Flores Paredes（Gael Flores Paredes）
+- C674 Santiago Salazar Ruiz（Santiago Salazar Ruiz）
